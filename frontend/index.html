@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Dashboard</h1>
+    <div id="profile">
+      <p>Loading profile...</p>
+    </div>
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <div id="top-bar">
+    <h2>👤 Welcome, <span id="username"></span></h2>
+    <p>💰 Balance: <span id="balance">৳0</span></p>
+  </div>
+
+  <div id="action-buttons">
+    <button onclick="goToDeposit()">📥 Deposit</button>
+    <button onclick="goToDashboard()">📊 Dashboard</button>
+    <button onclick="goToProfile()">👤 Profile</button>
+    <button onclick="goToWithdraw()">📤 Withdraw</button>
+  </div>
+
+  <hr>
+
+  <div id="tournament-section">
+    <h3>🎮 Available Tournaments</h3>
+    <div id="tournament-list"></div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>📥 Deposit</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <div class="deposit-container">
+    <h2>📥 বিকাশে টাকা পাঠান</h2>
+
+    <div class="rules">
+      <p>✅ সঠিক ট্রানজেকশন আইডি দিন</p>
+      <p>✅ টাকা পাঠানোর পর ৫ মিনিটের মধ্যে কনফার্ম করুন</p>
+      <p>✅ ভুল আইডি দিলে টাকা ফেরত পাবেন না</p>
+      <p>✅ ভুল নাম্বার এ টাকা দিলে টাকা ফেরত পাবেন না</p>
+    </div>
+
+    <div class="bkash-info">
+      <p><strong>📱 বিকাশ নাম্বার:</strong> 01735164220</p>
+      <p><strong>💰 মিনিমাম অ্যামাউন্ট:</strong> ৳10</p>
+    </div>
+
+    <input type="text" id="trxId" placeholder="🔢 ট্রানজেকশন আইডি দিন">
+    <input type="number" id="amount" placeholder="💰 কত টাকা পাঠিয়েছেন?" min="10">
+    <button onclick="submitDeposit()">✅ কনফার্ম</button>
+
+    <p id="responseMsg"></p>
+  </div>
+
+  <script src="js/deposit.js"></script>
+</body>
+</html>
+
+

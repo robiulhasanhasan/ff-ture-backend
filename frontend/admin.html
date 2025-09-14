@@ -1,0 +1,73 @@
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>অ্যাডমিন প্যানেল</title>
+  <style>
+    body {
+      font-family: 'SolaimanLipi', sans-serif;
+      background-color: #f0f0f0;
+      padding: 20px;
+    }
+    .panel {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    #responseMsg {
+      margin-top: 15px;
+      color: #d00;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h1>স্বাগতম, অ্যাডমিন!</h1>
+    <p>এখানে আপনি ইউজার ম্যানেজ করতে পারবেন, রিপোর্ট দেখতে পারবেন, এবং সিস্টেম কনফিগার করতে পারবেন।</p>
+    <ul>
+      <li><a href="/users">ইউজার তালিকা</a></li>
+      <li><a href="/reports">রিপোর্ট</a></li>
+      <li><a href="/settings">সেটিংস</a></li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h2>📥 পেন্ডিং ডিপোজিট রিকোয়েস্ট</h2>
+    <table id="depositTable" border="1" cellpadding="10" style="width:100%; background:#fff; margin-top:20px;">
+      <thead>
+        <tr>
+          <th>ইউজার</th>
+          <th>ট্রানজেকশন আইডি</th>
+          <th>অ্যামাউন্ট</th>
+          <th>অ্যাকশন</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- JS দিয়ে populate হবে -->
+      </tbody>
+    </table>
+    <div id="responseMsg"></div>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
+
+
